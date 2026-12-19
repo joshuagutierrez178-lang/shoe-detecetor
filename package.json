@@ -1,0 +1,13 @@
+{
+  "name": "shoe-detector-supabase",
+  "version": "2.0.0",
+  "description": "Shoe detection website (sneaker, boots, sandal) - YOLO11 ONNX in the browser + Supabase",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

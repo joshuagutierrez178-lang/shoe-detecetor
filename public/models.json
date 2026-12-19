@@ -1,0 +1,28 @@
+{
+  "inputSize": 320,
+  "models": [
+    { "id": "sneaker", "code": "M1", "title": "Sneaker detector", "file": "models/sneaker.onnx", "labels": ["sneaker"] },
+    { "id": "boots",   "code": "M2", "title": "Boots detector",   "file": "models/boots.onnx",   "labels": ["boots"] },
+    { "id": "sandal",  "code": "M3", "title": "Sandal detector",  "file": "models/sandal.onnx",  "labels": ["sandal"] }
+  ],
+  "modes": [
+    { "id": "sneaker", "title": "M1 · Sneaker detector", "models": ["sneaker"] },
+    { "id": "boots",   "title": "M2 · Boots detector",   "models": ["boots"] },
+    { "id": "sandal",  "title": "M3 · Sandal detector",  "models": ["sandal"] },
+    { "id": "all",     "title": "All three models (M1 + M2 + M3)", "models": ["sneaker", "boots", "sandal"] }
+  ],
+  "info": {
+    "sneaker": {
+      "purpose": "Finds sneakers (athletic / casual closed shoes) in a photo or live camera frame.",
+      "limitations": "Weaker on unusual angles, heavy occlusion, very small shoes and cluttered backgrounds. Can confuse other footwear with sneakers at low thresholds."
+    },
+    "boots": {
+      "purpose": "Finds boots (ankle-high or taller footwear) in a photo or live camera frame.",
+      "limitations": "Weaker on unusual angles, heavy occlusion, very small objects and cluttered backgrounds. Short boots can be confused with sneakers."
+    },
+    "sandal": {
+      "purpose": "Finds sandals (open footwear with straps) in a photo or live camera frame.",
+      "limitations": "Weaker on unusual angles, heavy occlusion, very small objects and cluttered backgrounds. Bare feet and slippers can be confused with sandals."
+    }
+  }
+}

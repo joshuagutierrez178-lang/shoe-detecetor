@@ -1,0 +1,4 @@
+# For Apache hosting (e.g. Hostinger): make sure .wasm and .mjs are served with the right types.
+AddType application/wasm .wasm
+AddType text/javascript .mjs
+AddType application/octet-stream .onnx
